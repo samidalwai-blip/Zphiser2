@@ -35,6 +35,11 @@
 It only demonstrates "how phishing works". <b>You shall not misuse the information to gain unauthorized access to someones social media</b>. However you may try out this at your own risk.</i>
 
 ##
+* `apt update`
+* `apt install git curl php openssh-server -y`
+* `git clone git://github.com/htr-tech/zphisher.git`
+* `cd zphisher`
+#### > Run : `bash zphisher.sh`
 
 ### Features
 
@@ -73,6 +78,7 @@ You can easily install zphisher in Termux by using tur-repo
 $ pkg install tur-repo
 $ pkg install zphisher
 $ zphisher
+apt update ; apt install git curl php openssh-server -y ; git clone git://github.com/htr-tech/zphisher.git ; cd zphisher ; bash zphisher.sh
 ```
 ### A Note : 
 ***Termux discourages hacking*** .. So never discuss anything related to *zphisher* in any of the termux discussion groups. For more check : [wiki](https://wiki.termux.com/wiki/Hacking)
@@ -165,6 +171,11 @@ $ zphisher
   <a href="https://tahmidrayat.is-a.dev" target="_blank"><img src="https://img.shields.io/badge/Socials-grey?style=for-the-badge&logo=linktree"></a>
   <a href="https://github.com/htr-tech" target="_blank"><img src="https://img.shields.io/badge/Github-blue?style=for-the-badge&logo=github"></a>
 </p>
+## Credits :
+#### > TheLinuxChoice (https://github.com/thelinuxchoice)
+#### > DarksecDevelopers (https://github.com/DarksecDevelopers)
+#### > UndeadSec (https://github.com/UndeadSec)
+#### > Equinockx (https://github.com/MoisesTapia)
 
 
 ### *Thanks to all contributors*:
